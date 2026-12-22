@@ -1,30 +1,13 @@
 # Hi, I'm DesolateYH 👋
 
-**Go backend & AI tooling developer · open-source contributor**
+**Go backend & AI tooling developer**
 
-I build practical backend services, AI/Agent tooling, and small useful tools — and contribute focused fixes back to the projects I use. Most of my work is in **Go**, **TypeScript**, and **Python**, with detours into Rust, Swift, and Java when the problem calls for it.
+I build practical backend services, AI/Agent tooling, and small useful tools. Most of my work is in **Go**, **TypeScript**, and **Python**, with detours into Rust, Swift, and Java when the problem calls for it.
 
-- 🔭 Recently contributing to AI agents, RAG, and developer tooling
+- 🔭 Interested in AI agents, RAG, and developer tooling
 - 🧰 Favorite stack: Go (Gin, Kitex) · TypeScript · Python · Tauri / Wails
 - 🌏 中文 / English
 - 💬 Open to collaboration — feel free to open an issue or start a discussion
-
-## Open-source contributions
-
-Selected fixes across AI and developer-tooling projects:
-
-| Project | PR | What it fixes | Status |
-|---|---|---|---|
-| [danielmiessler/Fabric](https://github.com/danielmiessler/Fabric) | [#2423](https://github.com/danielmiessler/Fabric/pull/2423) | Resolve `~user` paths instead of expanding them under the current home | ✅ Merged |
-| [langgenius/dify](https://github.com/langgenius/dify) | [#48604](https://github.com/langgenius/dify/pull/48604) | Return `429 too_many_requests` at the app concurrency limit | Open |
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [#23861](https://github.com/infiniflow/ragflow/pull/23861) | Enable citation grounding in the Deep research template | Open |
-| [ollama/ollama](https://github.com/ollama/ollama) | [#20610](https://github.com/ollama/ollama/pull/20610) | Recognize qwen3-coder tool calls missing the opening tag | Open |
-| [aaif-goose/goose](https://github.com/aaif-goose/goose) | [#14305](https://github.com/aaif-goose/goose/pull/14305) | Show the resolved global memory directory in instructions | Open |
-| [charmbracelet/crush](https://github.com/charmbracelet/crush) | [#4675](https://github.com/charmbracelet/crush/pull/4675) | Fire the Interrupt hook on shutdown when a run is still busy | Open |
-| [cloudwego/eino](https://github.com/cloudwego/eino) | [#1542](https://github.com/cloudwego/eino/pull/1542) | Avoid mutating template media URLs in `formatMultiContent` | Open |
-| [diesel-rs/diesel](https://github.com/diesel-rs/diesel) | [#5526](https://github.com/diesel-rs/diesel/pull/5526) | Emit spanned errors and fully qualify generated paths for `MultiConnection` | Open |
-
-> Also contributing to `charmbracelet/bubbles`, `stablyai/orca`, and others.
 
 ## Selected projects
 
